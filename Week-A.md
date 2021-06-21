@@ -10,3 +10,4 @@ Welcome to the Alchemy-ATeam wiki!
 - Despite the many struggles we were able to get our project to run.
 - Every team member had great and positive output and feedback working towards the project.
 - Every member went the extra mile to reach out and meet frequently and help each other especially those that were struggling more than others.
+- We will start to meet more often since the projects will start to get harder
