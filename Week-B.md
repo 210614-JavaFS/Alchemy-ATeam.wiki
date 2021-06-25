@@ -11,8 +11,7 @@ Project B
         - We discussed how to resolve the issues we had with our codes.
         - Still encountering a few problems with merge conflicts.
         - We create blueprint into Lucidchart.
-        - We worked on Powerpoint where each team member participate.
-
+        
 * 06/22/2021:
 
 
@@ -22,10 +21,14 @@ Project B
 * 06/24/2021: -Team raised different issues with our project code.
               -Change code to fix issues with Interacting with objects.
               -Addressed issues the team is encountering with our project.
+              - We worked on Powerpoint where each team member participate.
+
 
 
 
 * 06/25/2021: - We discussed how to resolve the issues we had with our codes. 
               - Still encountering a few problems with merge conflicts.
+              - We worked on Powerpoint where each team member participate.
+
 
 
