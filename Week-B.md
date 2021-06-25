@@ -6,3 +6,17 @@ Stand-UP
               -Still encountering a few problems with merge conflicts.
 
 Project B
+* 06/21/2021:
+
+
+* 06/22/2021:
+
+
+* 06/23/2021:
+
+
+* 06/24/2021:
+
+
+
+* 06/25/2021
