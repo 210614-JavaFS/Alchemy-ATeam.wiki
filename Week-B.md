@@ -15,6 +15,7 @@ Project B
 
 
 * 06/24/2021: -Team raised different issues with our project code.
+              -Change code to fix issues with Interacting with objects.
               -Addressed issues the team is encountering with our project.
 
 
