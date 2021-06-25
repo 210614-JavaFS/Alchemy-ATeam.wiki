@@ -7,7 +7,11 @@ Stand-UP
 
 Project B
 * 06/21/2021:
-
+                - We finalize the code into the parts where every decided what rooms they create and interacting their objects.
+                - We discussed how to resolve the issues we had with our codes.
+                - Still encountering a few problems with merge conflicts.
+                - We create blueprint into Lucidchart.
+                - We worked on Powerpoint where each team member participate.
 
 * 06/22/2021:
 
