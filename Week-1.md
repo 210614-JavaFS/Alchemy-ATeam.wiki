@@ -1,1 +1,1 @@
-# Stand up Notes for Week 1
+Stand up Notes for Week 1
