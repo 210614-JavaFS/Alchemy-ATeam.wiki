@@ -5,26 +5,26 @@ Stand up Notes for Week 1
 * Talk about Matthew stepping out of the team and looking forward what could happen with the rebalancing of the team.
 
 6/29/2021:
-* Tremaine Mcintosh
+* Tremaine Mcintosh -
   Reviews the topics of the last two weeks.
   Created a UML Diagram for Project 0 but still trying to understand the whole project.
 
-* Teresa Maina
+* Teresa Maina -
   Going through the notes of the last two weeks.
   Reading and trying to understand the Project 0.
 
-* Muhammad Siddiqui
+* Muhammad Siddiqui -
   Looked through the project.
   Made a diagram of the Project 0.
   Probably will start today to work on the project.
 
-* Nattee Setobol
+* Nattee Setobol -
   Did a diagram for the Project 0. Today will try to make a Database diagram.
 
-* Bryan Valenzuela
+* Bryan Valenzuela -
   Worked on the Maven integration of the project.
 
-* Jonathan Vazquez
+* Jonathan Vazquez -
   Started planning the flow of the program and I will try to start something today.
 
 
