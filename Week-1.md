@@ -43,7 +43,7 @@ Start gathering the materials and building the Project 0.
 Go through the notes. 
 Only Blocker is Maven's dependencies.
 
-* Nattee Setobol -
+* Nattee Setobol - Yesterday, I drew a database diagram that I will prob change later, studied for a bit and I did some of the skeleton of the code. I'm not sure how to exactly compile with maven yet. Today I will study more and try to do more coding on the project.
 
 
 * Bryan Valenzuela -
