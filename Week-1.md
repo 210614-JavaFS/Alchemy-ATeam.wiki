@@ -39,7 +39,9 @@ Stand up Notes for Week 1
 
 
 * Muhammad Siddiqui -
-
+Start gathering the materials and building the Project 0.
+Go through the notes. 
+Only Blocker is Maven's dependencies.
 
 * Nattee Setobol -
 
