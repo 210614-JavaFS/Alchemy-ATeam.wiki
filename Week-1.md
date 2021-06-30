@@ -19,7 +19,7 @@ Stand up Notes for Week 1
   Probably will start today to work on the project.
 
 * Nattee Setobol -
-  Did a diagram for the Project 0. Today will try to make a Database diagram.
+  Did a diagram for Project 0. Today will try to make a Database diagram.
 
 * Bryan Valenzuela -
   Worked on the Maven integration of the project.
@@ -28,7 +28,7 @@ Stand up Notes for Week 1
   Started planning the flow of the program and I will try to start something today.
 
 6/30/2021:
-* Tremaine Mcintosh -
+* Tremaine Mcintosh - Start making personal notes/ study material, testing maven to understand the process. No blockers so far.May start project zero 
 
 
 * Teresa Maina -
