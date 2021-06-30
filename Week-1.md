@@ -35,6 +35,7 @@ Stand up Notes for Week 1
 - Looked over the project requirements.
 - Studied and went over previous material covered in class.
 - Did "outside" research on maven and how it operates.
+- Watched Tim's video from the previous day.
 
 
 * Muhammad Siddiqui -
