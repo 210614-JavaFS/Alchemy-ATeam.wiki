@@ -27,4 +27,21 @@ Stand up Notes for Week 1
 * Jonathan Vazquez -
   Started planning the flow of the program and I will try to start something today.
 
+6/29/2021:
+* Tremaine Mcintosh -
+
+
+* Teresa Maina -
+
+
+* Muhammad Siddiqui -
+
+
+* Nattee Setobol -
+
+
+* Bryan Valenzuela -
+
+
+* Jonathan Vazquez -
 
