@@ -47,7 +47,10 @@ Only Blocker is Maven's dependencies.
 
 
 * Bryan Valenzuela -
-
+Started working at the project 
+Study marven from yesterday's video
+Today I plan to study other topics that I don't fully understand
+Add more to the project
 
 * Jonathan Vazquez -
 
