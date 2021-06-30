@@ -52,5 +52,5 @@ Study marven from yesterday's video
 Today I plan to study other topics that I don't fully understand
 Add more to the project
 
-* Jonathan Vazquez -
+* Jonathan Vazquez - Used the Study guide, training notes, and personal notes to study for the one-on-one for tomorrow. Watched the June 28th training recording to solve some Maven things. I will not work in the project today so I can study more for the one-on-one tomorrow.
 
