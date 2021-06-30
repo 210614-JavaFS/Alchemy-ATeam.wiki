@@ -36,6 +36,8 @@ Stand up Notes for Week 1
 - Studied and went over previous material covered in class.
 - Did "outside" research on maven and how it operates.
 - Watched Tim's video from the previous day.
+- Will start on Project 0 today.
+- No blockers so far.
 
 
 * Muhammad Siddiqui -
