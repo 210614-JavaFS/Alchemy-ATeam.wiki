@@ -54,5 +54,14 @@ Study marven from yesterday's video
 Today I plan to study other topics that I don't fully understand
 Add more to the project
 
-* Jonathan Vazquez - Used the Study guide, training notes, and personal notes to study for the one-on-one for tomorrow. Watched the June 28th training recording to solve some Maven things. I will not work in the project today so I can study more for the one-on-one tomorrow.
+* Jonathan Vazquez  -Used the Study guide, training notes, and personal notes to study for the one-on-one for tomorrow. Watched the June 28th training recording to solve some Maven things. I will not work in the project today so I can study more for the one-on-one tomorrow.
 
+07/01/2021
+* Muhammad Siddiqui:
+Yesterday I studies for the One on One and run through some code to practice. Fix the maven dependencies and Today foucing on Project 0 and 
+no blocker.
+* Jonathan Vazquez:
+* Bryan Valenzuela:
+* Teresa Maina: 
+* Tremaine Mcintosh:
+* Nattee Setobol: 
