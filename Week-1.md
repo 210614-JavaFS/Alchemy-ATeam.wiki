@@ -63,5 +63,5 @@ no blocker.
 * Jonathan Vazquez:
 * Bryan Valenzuela:
 * Teresa Maina: 
-* Tremaine Mcintosh:
+* Tremaine Mcintosh: Review note for one on one, watch videos to understand technical terms, will review project today. No Blockers
 * Nattee Setobol: Yesterday, I fixed my program's skeleton to fit the OOP and MVC methodology and studied for the test. I plan to finish my program skeleton and hopefully get the database to work.   
