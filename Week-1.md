@@ -64,7 +64,8 @@ no blocker.
 
 * Jonathan Vazquez:
 
-* Bryan Valenzuela:
+* Bryan Valenzuela: -Yesterday I study about lamda and the different types arrays and some topics related to marven.
+-today I'm planning to add more things to the project on base of the demo rvatureAdventures
 
 * Teresa Maina: 
 - Learned alittle bit about Maven and I'm still trying to understand most of the little nooks and cracks of it.
