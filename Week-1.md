@@ -49,6 +49,7 @@ Only Blocker is Maven's dependencies.
 
 
 * Bryan Valenzuela -
+
 Started working at the project 
 Study marven from yesterday's video
 Today I plan to study other topics that I don't fully understand
@@ -60,8 +61,16 @@ Add more to the project
 * Muhammad Siddiqui:
 Yesterday I studies for the One on One and run through some code to practice. Fix the maven dependencies and Today foucing on Project 0 and 
 no blocker.
+
 * Jonathan Vazquez:
+
 * Bryan Valenzuela:
+
 * Teresa Maina: 
+- Learned alittle bit about Maven and I'm still trying to understand most of the little nooks and cracks of it.
+- Spent most of my time studying for the upcoming one on one assessments.
+- Haven't encountered any blockers so far.
+ 
 * Tremaine Mcintosh: Review note for one on one, watch videos to understand technical terms, will review project today. No Blockers
+
 * Nattee Setobol: Yesterday, I fixed my program's skeleton to fit the OOP and MVC methodology and studied for the test. I plan to finish my program skeleton and hopefully get the database to work.   
