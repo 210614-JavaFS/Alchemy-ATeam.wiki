@@ -79,7 +79,7 @@ no blocker.
 07/02/2021
 * Muhammad Siddiqui:
 
-* Jonathan Vazquez:
+* Jonathan Vazquez: Yesterday I studied completely for the one-on-one interview. Potentially starting the project today after resolving Maven blockage I have. 
 
 * Bryan Valenzuela: 
 
