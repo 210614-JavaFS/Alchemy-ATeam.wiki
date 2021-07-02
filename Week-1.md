@@ -77,7 +77,7 @@ no blocker.
 * Nattee Setobol: Yesterday, I fixed my program's skeleton to fit the OOP and MVC methodology and studied for the test. I plan to finish my program skeleton and hopefully get the database to work.   
 
 07/02/2021
-* Muhammad Siddiqui:
+* Muhammad Siddiqui:Yesterday, Studies for One-on-One and worked on Project 0 and so far no Blockers.
 
 * Jonathan Vazquez: Yesterday I studied completely for the one-on-one interview. Potentially starting the project today after resolving Maven blockage I have. 
 
