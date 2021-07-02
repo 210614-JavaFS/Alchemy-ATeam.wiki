@@ -62,7 +62,7 @@ Add more to the project
 Yesterday I studies for the One on One and run through some code to practice. Fix the maven dependencies and Today foucing on Project 0 and 
 no blocker.
 
-* Jonathan Vazquez:Yesterday I studied for the one-on-one using personal notes and the training notes that Tim writes everyday. Today I plan to study more if I am not interviewed on the one-on-one. I will study more about maven to start my project0.
+* Jonathan Vazquez: Yesterday I studied for the one-on-one using personal notes and the training notes that Tim writes everyday. Today I plan to study more if I am not interviewed on the one-on-one. I will study more about maven to start my project0.
 
 * Bryan Valenzuela: -Yesterday I study about lamda and the different types arrays and some topics related to marven.
 -today I'm planning to add more things to the project on base of the demo rvatureAdventures
@@ -75,3 +75,18 @@ no blocker.
 * Tremaine Mcintosh: Review note for one on one, watch videos to understand technical terms, will review project today. No Blockers
 
 * Nattee Setobol: Yesterday, I fixed my program's skeleton to fit the OOP and MVC methodology and studied for the test. I plan to finish my program skeleton and hopefully get the database to work.   
+
+07/01/2021
+* Muhammad Siddiqui:
+
+* Jonathan Vazquez:
+
+* Bryan Valenzuela: 
+
+* Teresa Maina: 
+
+ 
+* Tremaine Mcintosh:
+
+* Nattee Setobol:  
+
