@@ -84,6 +84,9 @@ no blocker.
 * Bryan Valenzuela: 
 
 * Teresa Maina: 
+- Spent time going over Tim's Maven videos and tried to understand them.
+- Started writing code for ProjO
+- No blockers at the moment.
 
 * Tremaine Mcintosh:
 
