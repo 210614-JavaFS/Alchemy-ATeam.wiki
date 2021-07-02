@@ -62,7 +62,7 @@ Add more to the project
 Yesterday I studies for the One on One and run through some code to practice. Fix the maven dependencies and Today foucing on Project 0 and 
 no blocker.
 
-* Jonathan Vazquez:
+* Jonathan Vazquez:Yesterday I studied for the one-on-one using personal notes and the training notes that Tim writes everyday. Today I plan to study more if I am not interviewed on the one-on-one. I will study more about maven to start my project0.
 
 * Bryan Valenzuela: -Yesterday I study about lamda and the different types arrays and some topics related to marven.
 -today I'm planning to add more things to the project on base of the demo rvatureAdventures
