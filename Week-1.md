@@ -76,7 +76,7 @@ no blocker.
 
 * Nattee Setobol: Yesterday, I fixed my program's skeleton to fit the OOP and MVC methodology and studied for the test. I plan to finish my program skeleton and hopefully get the database to work.   
 
-07/01/2021
+07/02/2021
 * Muhammad Siddiqui:
 
 * Jonathan Vazquez:
@@ -85,7 +85,6 @@ no blocker.
 
 * Teresa Maina: 
 
- 
 * Tremaine Mcintosh:
 
 * Nattee Setobol:  
