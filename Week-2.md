@@ -15,6 +15,6 @@ Teresa Maina:
 - Did supplemental reading and went over some of last weeks videos.
 - No blockers so far.
 
-Tremaine Mcintosh:
+Tremaine Mcintosh: Research and watch videos to help complete different parts of my project and also studying for QC and quiz.
 
 Nattee Setobol:
