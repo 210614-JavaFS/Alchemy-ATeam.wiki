@@ -18,3 +18,4 @@ Teresa Maina:
 Tremaine Mcintosh: Research and watch videos to help complete different parts of my project and also studying for QC and quiz.
 
 Nattee Setobol:
+-Starting coding on some parts of the projects such a login, user/admin's actions, studied a bit more. I will continue to work on more of the project and hope to finish user's action code.
