@@ -13,6 +13,7 @@ Teresa Maina:
 - Over the weekend I worked on the project.
 - I also studied for the quiz.
 - Did supplemental reading and went over some of last weeks videos.
+- No blockers so far.
 
 Tremaine Mcintosh:
 
