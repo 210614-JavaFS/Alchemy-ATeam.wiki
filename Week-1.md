@@ -81,7 +81,7 @@ no blocker.
 
 * Jonathan Vazquez: Yesterday I studied completely for the one-on-one interview. Potentially starting the project today after resolving Maven blockage I have. 
 
-* Bryan Valenzuela: 
+* Bryan Valenzuela: I study for the 1-on-1 and after that I work more into the project
 
 * Teresa Maina: 
 - Spent time going over Tim's Maven videos and tried to understand them.
