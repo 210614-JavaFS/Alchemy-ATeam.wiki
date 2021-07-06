@@ -1,2 +1,2 @@
-Standup Notes for Week 2
+Stand Up Notes for Week 2
 
