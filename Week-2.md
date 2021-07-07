@@ -32,5 +32,5 @@ Teresa Maina:
 
 Jonathan Vazquez:
 
-Muhammad Siddiqui:
+Muhammad Siddiqui: Yesterday build a database in AWS, connect with DBeaver and working in Project 0 and no Blocker. 
 
