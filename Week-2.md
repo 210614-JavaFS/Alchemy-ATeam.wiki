@@ -2,7 +2,7 @@ Stand Up Notes for Week 2
 
 07/06/2021
 
-Muhammad Siddiqui:
+Muhammad Siddiqui:Over the Weekend studies about the QC and Worked on Project 0. Today i'm excepting learning about AWS and no blocker.
 
 Jonathan Vazquez: Studied for the QC Interview and started working on the project. Today I plan to continue on the project. No blockers for the moment
 
@@ -19,3 +19,18 @@ Tremaine Mcintosh: Research and watch videos to help complete different parts of
 
 Nattee Setobol:
 -Starting coding on some parts of the projects such a login, user/admin's actions, studied a bit more. I will continue to work on more of the project and hope to finish user's action code.
+
+07/07/2021
+
+Tremaine Mcintosh:
+
+Nattee Setobol:
+
+Bryan Valenzuela:
+
+Teresa Maina:
+
+Jonathan Vazquez:
+
+Muhammad Siddiqui:
+
