@@ -24,7 +24,7 @@ Nattee Setobol:
 
 Tremaine Mcintosh:
 
-Nattee Setobol:
+Nattee Setobol: Worked a bit more on the project. Going to try to do hackerrank every morning to improve my skills and work more on the project, mainly the functionality of Depositing money and withdrawing money.
 
 Bryan Valenzuela:
 
