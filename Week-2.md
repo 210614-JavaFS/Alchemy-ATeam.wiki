@@ -36,3 +36,17 @@ Jonathan Vazquez:
 
 Muhammad Siddiqui: Yesterday build a database in AWS, connect with DBeaver and working in Project 0 and no Blocker. 
 
+07/08/2021
+
+Tremaine Mcintosh: 
+
+Nattee Setobol: 
+
+Bryan Valenzuela:
+
+Teresa Maina:
+
+Jonathan Vazquez:
+
+Muhammad Siddiqui
+
