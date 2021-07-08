@@ -29,6 +29,9 @@ Nattee Setobol: Worked a bit more on the project. Going to try to do hackerrank 
 Bryan Valenzuela:
 
 Teresa Maina:
+- Listened to yesterday's class video to get a better understanding of the AWS database and DBeaver.
+- Worked on project 0.
+- No blockers.
 
 Jonathan Vazquez:
 
