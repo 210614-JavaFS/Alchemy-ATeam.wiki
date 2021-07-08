@@ -9,7 +9,6 @@ Jonathan Vazquez: Studied for the QC Interview and started working on the projec
 Bryan Valenzuela:
 
 Teresa Maina:
-*Teresa Maina
 - Over the weekend I worked on the project.
 - I also studied for the quiz.
 - Did supplemental reading and went over some of last weeks videos.
