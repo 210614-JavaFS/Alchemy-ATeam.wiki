@@ -48,5 +48,5 @@ Teresa Maina:
 
 Jonathan Vazquez:
 
-Muhammad Siddiqui
+Muhammad Siddiqui: Learn SQL and create tables for the project 0 in my DB and working on the project 0. No blockers.
 
