@@ -21,7 +21,7 @@ Nattee Setobol:
 
 07/07/2021
 
-Tremaine Mcintosh:
+Tremaine Mcintosh: make adjustments to proctect watch videos and did some reading over on certain topics.
 
 Nattee Setobol: Worked a bit more on the project. Going to try to do hackerrank every morning to improve my skills and work more on the project, mainly the functionality of Depositing money and withdrawing money.
 
