@@ -38,7 +38,7 @@ Muhammad Siddiqui: Yesterday build a database in AWS, connect with DBeaver and w
 
 07/08/2021
 
-Tremaine Mcintosh: 
+Tremaine Mcintosh: Work on the project, did some recap on a few topics no blockers.
 
 Nattee Setobol: 
 
