@@ -32,7 +32,7 @@ Teresa Maina:
 - Worked on project 0.
 - No blockers.
 
-Jonathan Vazquez:
+Jonathan Vazquez: Yesterday I worked on the project and looked on how I will be making the database. No blockers for the moment
 
 Muhammad Siddiqui: Yesterday build a database in AWS, connect with DBeaver and working in Project 0 and no Blocker. 
 
@@ -46,7 +46,8 @@ Bryan Valenzuela:
 
 Teresa Maina:
 
-Jonathan Vazquez:
+Jonathan Vazquez: After training, I read more about SQL and how can I use it efficiently on the project 0. I also started to making a draft of how I am going to make the data base. For today I plan to know how to connect Java to the database.
+
 
 Muhammad Siddiqui: Learn SQL and create tables for the project 0 in my DB and working on the project 0. No blockers.
 
