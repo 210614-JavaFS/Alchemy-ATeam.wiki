@@ -32,22 +32,21 @@ Teresa Maina:
 - Worked on project 0.
 - No blockers.
 
-Jonathan Vazquez: Yesterday I worked on the project and looked on how I will be making the database. No blockers for the moment
+Jonathan Vazquez:
 
 Muhammad Siddiqui: Yesterday build a database in AWS, connect with DBeaver and working in Project 0 and no Blocker. 
 
 07/08/2021
 
-Tremaine Mcintosh: Work on the project, did some recap on a few topics no blockers.
+Tremaine Mcintosh: 
 
-Nattee Setobol: 
+Nattee Setobol: I finished the code portion for withdrawing and depositing money. I need to do the transfer money to another account portion of the code as well as the employee and admin panel to approve and deny accounts. I also need to do Logging, testing scripts, redo my database, and transfer my database to the cloud. So far I have no blockers. I hope to finish all this by the due date. I have no blockers. 
 
 Bryan Valenzuela:
 
 Teresa Maina:
 
-Jonathan Vazquez: After training, I read more about SQL and how can I use it efficiently on the project 0. I also started to making a draft of how I am going to make the data base. For today I plan to know how to connect Java to the database.
+Jonathan Vazquez:
 
-
-Muhammad Siddiqui: Learn SQL and create tables for the project 0 in my DB and working on the project 0. No blockers.
+Muhammad Siddiqui
 
