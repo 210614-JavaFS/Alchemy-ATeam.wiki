@@ -40,7 +40,7 @@ Muhammad Siddiqui: Yesterday build a database in AWS, connect with DBeaver and w
 
 Tremaine Mcintosh: 
 
-Nattee Setobol: I finished the code portion for withdrawing and depositing money. I need to do the transfer money to another account portion of the code as well as the employee and admin panel to approve and deny accounts. I also need to do Logging, testing scripts, redo my database, and transfer my database to the cloud. So far I have no blockers. I hope to finish all this by the due date. I have no blockers. 
+Nattee Setobol: I finished the code portion for withdrawing and depositing money. I need to do the transfer money to another account portion of the code as well as the employee and admin panel to approve and deny accounts. I also need to do Logging, testing scripts, redo my database, and transfer my database to the cloud. I hope to finish all this by the due date. I have no blockers. 
 
 Bryan Valenzuela:
 
