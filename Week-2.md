@@ -59,6 +59,9 @@ Nattee Setobol: I finished the code portion for withdrawing and depositing money
 Bryan Valenzuela:
 
 Teresa Maina:
+- Worked on project0.
+- Created my Projects' database.
+- Went over the Dbeaver videos.
 
 Jonathan Vazquez: Yesterday I realized that I might need to make the project from zero because I did not structure that well. I will look more into it today and see what can I do. 
 
