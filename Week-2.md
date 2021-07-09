@@ -6,7 +6,7 @@ Muhammad Siddiqui:Over the Weekend studies about the QC and Worked on Project 0.
 
 Jonathan Vazquez: Studied for the QC Interview and started working on the project. Today I plan to continue on the project. No blockers for the moment
 
-Bryan Valenzuela:
+Bryan Valenzuela:Finish with the structure for project zero and study main topics for the QC
 
 Teresa Maina:
 - Over the weekend I worked on the project.
@@ -25,7 +25,7 @@ Tremaine Mcintosh: make adjustments to proctect watch videos and did some readin
 
 Nattee Setobol: Worked a bit more on the project. Going to try to do hackerrank every morning to improve my skills and work more on the project, mainly the functionality of Depositing money and withdrawing money.
 
-Bryan Valenzuela:
+Bryan Valenzuela: I watched some videos on how to use AWS
 
 Teresa Maina:
 - Listened to yesterday's class video to get a better understanding of the AWS database and DBeaver.
@@ -42,7 +42,7 @@ Tremaine Mcintosh:
 
 Nattee Setobol: I finished the code portion for withdrawing and depositing money. I need to do the transfer money to another account portion of the code as well as the employee and admin panel to approve and deny accounts. I also need to do Logging, testing scripts, redo my database, and transfer my database to the cloud. I hope to finish all this by the due date. I have no blockers. 
 
-Bryan Valenzuela:
+Bryan Valenzuela: My only blocker was trying to understand how to connect the data base with my java project 
 
 Teresa Maina:
 
@@ -56,7 +56,7 @@ Tremaine Mcintosh:
 
 Nattee Setobol: I finished the code portion for withdrawing and depositing money. I need to do the transfer money to another account portion of the code as well as the employee and admin panel to approve and deny accounts. I also need to do Logging, testing scripts, redo my database, and transfer my database to the cloud. I hope to finish all this by the due date. I have no blockers. 
 
-Bryan Valenzuela:
+Bryan Valenzuela: I'm going to watch the recording form yesterday to connect the application since my internet went down 
 
 Teresa Maina:
 - Worked on project0.
