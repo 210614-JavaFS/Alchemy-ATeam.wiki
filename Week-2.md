@@ -65,5 +65,5 @@ Teresa Maina:
 
 Jonathan Vazquez: Yesterday I realized that I might need to make the project from zero because I did not structure that well. I will look more into it today and see what can I do. 
 
-Muhammad Siddiqui
+Muhammad Siddiqui: Working on Project 0 and no Blocker.
 
