@@ -16,7 +16,7 @@ Week 3 07/12/2021 - 07/16/2021
 5. Bryan Valenzuela:
 
 *****************************
-07/14/2021
+07/14/2021 (Project 0 Presentation Day)
 1. Jonathan Vazquez: 
 2. Tremaine Mcintosh:
 3. Nattee Setobol:
