@@ -5,5 +5,5 @@
 5. [Week 3](https://github.com/210614-JavaFS/Alchemy-ATeam/wiki/Week-3)
 
 ---
-*Alchemy-ATeam Projects Retrospective*  
-1.[Retrospective Project 0](https://github.com/210614-JavaFS/Alchemy-ATeam/wiki/Retrospective-Project-0)
+**Alchemy-ATeam Projects Retrospective**  
+1. [Retrospective Project 0](https://github.com/210614-JavaFS/Alchemy-ATeam/wiki/Retrospective-Project-0)
