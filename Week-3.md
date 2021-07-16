@@ -38,4 +38,4 @@ Week 3 07/12/2021 - 07/16/2021
 3. Nattee Setobol:
 4. Muhammad Siddiqui: 
 5. Bryan Valenzuela:
-6. Aaron Killeen:
+6. Aaron Killeen:  SQL practice, learning javascript, coding challenge, no blockers.
