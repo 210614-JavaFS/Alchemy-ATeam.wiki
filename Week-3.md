@@ -30,3 +30,12 @@ Week 3 07/12/2021 - 07/16/2021
 3. Nattee Setobol:
 4. Muhammad Siddiqui: 
 5. Bryan Valenzuela:
+
+*****************************
+07/16/2021 (Aaron Killeen the team because of rebalancing of teams)
+1. Jonathan Vazquez: 
+2. Tremaine Mcintosh:
+3. Nattee Setobol:
+4. Muhammad Siddiqui: 
+5. Bryan Valenzuela:
+6. Aaron Killeen:
