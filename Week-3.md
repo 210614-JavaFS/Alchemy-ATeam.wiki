@@ -35,7 +35,7 @@ Week 3 07/12/2021 - 07/16/2021
 07/16/2021 (Aaron Killeen the team because of rebalancing of teams)
 1. Jonathan Vazquez: 
 2. Tremaine Mcintosh:
-3. Nattee Setobol:
+3. Nattee Setobol: Yesterday, I created a database for the new project1, clone my repository and tried to set up a server with spring tools and tomcat server but got errors. Today, I fixed the server errors by deleting a dependency in the pom file. Today I will try to get a login page to work using javascript,AJX, bootstrap for the front end, sessions, and tomcat server. 
 4. Muhammad Siddiqui: Yesterday Learn JS, practices some staff that work on, finished Java Coding Challenge and so far no blocker. 
 5. Bryan Valenzuela:
 6. Aaron Killeen:  SQL practice, learning javascript, coding challenge, no blockers.
