@@ -36,6 +36,6 @@ Week 3 07/12/2021 - 07/16/2021
 1. Jonathan Vazquez: 
 2. Tremaine Mcintosh:
 3. Nattee Setobol:
-4. Muhammad Siddiqui: 
+4. Muhammad Siddiqui: Yesterday Learn JS, practices some staff that work on, finished Java Coding Challenge and so far no blocker. 
 5. Bryan Valenzuela:
 6. Aaron Killeen:  SQL practice, learning javascript, coding challenge, no blockers.
