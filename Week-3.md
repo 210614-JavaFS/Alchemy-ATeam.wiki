@@ -20,7 +20,7 @@ Week 3 07/12/2021 - 07/16/2021
 1. Jonathan Vazquez: Worked all night on the project again. Made the DAO, Controller and Service for the User class and connected it the users table in my Database. Couldn't implement everything of the project. My main problem was trying to understand the implementation of the DAO 
 2. Tremaine Mcintosh:
 3. Nattee Setobol:
-4. Muhammad Siddiqui: 
+4. Muhammad Siddiqui: Fix the error for project zero. Studies for the tops of SQL and no blockers.
 5. Bryan Valenzuela:
 
 *****************************
