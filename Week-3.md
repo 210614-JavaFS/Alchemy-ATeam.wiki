@@ -28,7 +28,7 @@ Week 3 07/12/2021 - 07/16/2021
 1. Jonathan Vazquez: Yesterday I was watching the videos to recap some info of the DAO,Maven,Etc. I searched some info of HTML,CSS and Javascript on W3school.
 2. Tremaine Mcintosh:
 3. Nattee Setobol:
-4. Muhammad Siddiqui: HTML is fan of that language and haven't work on it a lot, learning with the way its going and then repeating at night so far no blocker.
+4. Muhammad Siddiqui: HTML is not the language that i'm fan of and haven't work on it a lot, learning with the way its going and then repeating at night so far no blocker.
 5. Bryan Valenzuela:
 
 *****************************
