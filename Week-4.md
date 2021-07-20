@@ -1,4 +1,5 @@
 Week 4 07/19/2021 - 07/23/2021
+
 Monday
 1. Jonathan Vazquez:
 2. Nattee Setobol: 
