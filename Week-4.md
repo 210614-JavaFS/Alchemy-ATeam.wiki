@@ -2,7 +2,7 @@ Week 4 07/19/2021 - 07/23/2021
 
 Monday
 1. Jonathan Vazquez:
-2. Nattee Setobol: 
+2. Nattee Setobol:  Project1: Finished the login functionality. Need to research on spring tools and sessions. Study for the one-on-one, and quiz.
 3. Muhammad Siddiqui:Study for One-of-one and QC and Create DB for Project 1 and no blockers.
 4. Bryan Valenzuela:
 5. Aaron Killeen:  Did code peer review, practiced SQL, No blockers.
@@ -10,7 +10,7 @@ Monday
 
 Tuesday
 1. Jonathan Vazquez:
-2. Nattee Setobol: 
+2. Nattee Setobol: Project 1: Learned about httpSessions and implemented an httpSessions in the project, watched video "what the heck is the event loop anyways" JSConf EU. 
 3. Muhammad Siddiqui:Studies the topic for Project 1. No blocker. 
 4. Bryan Valenzuela:
 5. Aaron Killeen:  Study for Quiz, QC, will work on project today, no blockers.
