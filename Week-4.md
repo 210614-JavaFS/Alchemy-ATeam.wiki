@@ -5,6 +5,8 @@ Monday
 3. Muhammad Siddiqui:Study for One-of-one and QC and Create DB for Project 1 and no blockers.
 4. Bryan Valenzuela:
 5. Aaron Killeen:  Did code peer review, practiced SQL, No blockers.
+
+
 Tuesday
 1. Jonathan Vazquez:
 2. Nattee Setobol: 
