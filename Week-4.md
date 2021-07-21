@@ -14,4 +14,12 @@ Tuesday
 3. Muhammad Siddiqui:Studies the topic for Project 1. No blocker. 
 4. Bryan Valenzuela:
 5. Aaron Killeen:  Study for Quiz, QC, will work on project today, no blockers.
+
+
+Wednesday
+1. Jonathan Vazquez:
+2. Nattee Setobol: 
+3. Muhammad Siddiqui:
+4. Bryan Valenzuela:
+5. Aaron Killeen: Learned about servlets worked on projected, will continue working on project, no blockers.
 ***
