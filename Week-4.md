@@ -22,4 +22,11 @@ Wednesday
 3. Muhammad Siddiqui: Worked on Servlet, Forward, Redirect and Session and got the structured for project 1 and no blockers. 
 4. Bryan Valenzuela:
 5. Aaron Killeen: Learned about servlets worked on projected, will continue working on project, no blockers.
+
+
+Thursday
+1. Nattee Setobol: 
+2. Muhammad Siddiqui: 
+3. Bryan Valenzuela:
+4. Aaron Killeen: Learned about jackson, got examples working, no blockers.
 ***
