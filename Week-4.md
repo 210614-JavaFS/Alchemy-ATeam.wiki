@@ -25,7 +25,7 @@ Wednesday
 
 
 Thursday
-1. Nattee Setobol: 
+1. Nattee Setobol: Yesterday, I had to deal with git and how horrible it is because it doesn't like big files so I had to clone my repertory again and put my new files in it. Today, I finished ticket submission BUT I GIT DIDN'T LIKE MY BIG LOG FILE, SO I HAD TO DO THE SAME THING YESTERDAY. I ended up deleting my updated files and now I have to redo everything I did today. BLOCKERS: GITHUB. 
 2. Muhammad Siddiqui: 
 3. Bryan Valenzuela:
 4. Aaron Killeen: Learned about jackson, got examples working, no blockers.
