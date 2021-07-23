@@ -27,14 +27,14 @@ Wednesday
 Thursday
 1. Nattee Setobol: Yesterday, I had to deal with git and how horrible it is because it doesn't like big files so I had to clone my repertory again and put my new files in it. Today, I finished ticket submission BUT GIT DIDN'T LIKE MY BIG LOG FILE, SO I HAD TO DO THE SAME THING YESTERDAY. I ended up deleting by my updated files by mistake and now I have to redo everything I did today. BLOCKERS: GITHUB.
 I also watched the women in tech conference, yesterday and found it to be very interesting and look forward to more special events like these.
-2. Muhammad Siddiqui: 
+2. Muhammad Siddiqui:W Learned jackson and worked on Project one. I have trouble with HTML and LocalHosts.
 3. Bryan Valenzuela: Started the project with java main objects. Planning to start keep making progress of the project
 4. Aaron Killeen: Learned about jackson, got examples working, no blockers.
 
 
 Friday
 1. Nattee Setobol: 
-2. Muhammad Siddiqui: 
+2. Muhammad Siddiqui:Yesterday, we studies jenkins, typescript and run demos of them. Worked on Project One and Only Blocker is HTML file connections. 
 3. Bryan Valenzuela: 
 4. Aaron Killeen: Learned about Jenkins and node.js, practiced SQL, no blockers
 ***
