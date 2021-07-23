@@ -30,4 +30,11 @@ I also watched the women in tech conference, yesterday and found it to be very i
 2. Muhammad Siddiqui: 
 3. Bryan Valenzuela: Started the project with java main objects. Planning to start keep making progress of the project
 4. Aaron Killeen: Learned about jackson, got examples working, no blockers.
+
+
+Friday
+1. Nattee Setobol: 
+2. Muhammad Siddiqui: 
+3. Bryan Valenzuela: 
+4. Aaron Killeen: Learned about Jenkins and node.js, practiced SQL, no blockers
 ***
