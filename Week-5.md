@@ -2,7 +2,7 @@ Week 5 07/26/2021 - 07/30/2021
 
 Monday
 
-Nattee Setobol: Studied for the test, worked on the employee and manager portion of the project. Employees can now submit tickets and managers can view all pending tickets and approve or deny tickets. Today I will be working on the ticket history for managers, fix the logs, clean up and add errors, and add unit testing. I prob won't get that all done by today. No Blockers.  
+Nattee Setobol: Studied for the test, worked on the employee and manager portion of the project. Employees can now submit tickets and managers can view all pending tickets and approve or deny tickets. Today I will be working on the ticket history for managers, fix the logs, clean up and add errors on the front end, and add unit testing. I prob won't get that all done by today. No Blockers.  
 
 Muhammad Siddiqui: Worked on Project One and studies for QC and One-of-one. no blockers.
 
