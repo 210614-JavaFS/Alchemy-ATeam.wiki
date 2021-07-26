@@ -8,4 +8,4 @@ Muhammad Siddiqui:
 
 Bryan Valenzuela:
 
-Aaron Killeen: 
+Aaron Killeen: Worked on Project, studied for quiz, no blockers.
