@@ -3,6 +3,9 @@ Week 5 07/26/2021 - 07/30/2021
 Monday
 
 Nattee Setobol: 
+
 Muhammad Siddiqui:
+
 Bryan Valenzuela:
+
 Aaron Killeen: 
