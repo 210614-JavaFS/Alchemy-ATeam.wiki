@@ -4,7 +4,7 @@ Monday
 
 Nattee Setobol: 
 
-Muhammad Siddiqui:
+Muhammad Siddiqui: Worked on Project One and studies for QC and One-of-one. no blockers.
 
 Bryan Valenzuela:
 
