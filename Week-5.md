@@ -20,4 +20,4 @@ Bryan Valenzuela: Work on the project and catch up on some lectures
 Muhammad Siddiqui: Studies some topic related to project one and work on project one going with slow peace, hopefully finished before due date.no blocker.
 
 Nattee Setobol:
-Worked and finished on the manager being able to view history view. Today I need to design the pages and make it look nice, add some error messages,  fix the logs so it won't be so big, make the login and employee pages more dynamic, etc. I still have a lots of things to do and hopefully I will be finished by Friday. No Blockers.
+Worked and finished on the manager being able to view history view. Today I need to design the pages and make it look nice, add some error messages,  fix the logs so it won't be a big file that github doesn't like, make the login and employee pages more dynamic, etc. I still have a lots of things to do and hopefully I will be finished by Friday. No Blockers.
