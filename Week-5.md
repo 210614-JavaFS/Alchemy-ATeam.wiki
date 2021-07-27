@@ -6,7 +6,7 @@ Nattee Setobol: Studied for the test, worked on the employee and manager portion
 
 Muhammad Siddiqui: Worked on Project One and studies for QC and One-of-one. no blockers.
 
-Bryan Valenzuela:
+Bryan Valenzuela: Study mainly the sevlets topic and worked on the project
 
 Aaron Killeen: Worked on Project, studied for quiz, no blockers.
 
@@ -15,7 +15,7 @@ Tuesday
 
 Aaron Killeen:
 
-Bryan Valenzuela:
+Bryan Valenzuela: Work on the project and catch up on some lectures
 
 Muhammad Siddiqui: Studies some topic related to project one and work on project one going with slow peace, hopefully finished before due date.no blocker.
 
