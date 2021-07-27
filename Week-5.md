@@ -13,7 +13,7 @@ Aaron Killeen: Worked on Project, studied for quiz, no blockers.
 ***
 Tuesday
 
-Aaron Killeen:
+Aaron Killeen:  Did one on one, quiz, stand up, worked on project, no blockers.
 
 Bryan Valenzuela: Work on the project and catch up on some lectures
 
