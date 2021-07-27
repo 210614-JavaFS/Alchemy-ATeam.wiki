@@ -9,3 +9,10 @@ Muhammad Siddiqui: Worked on Project One and studies for QC and One-of-one. no b
 Bryan Valenzuela:
 
 Aaron Killeen: Worked on Project, studied for quiz, no blockers.
+
+***
+Tuesday
+Aaron Killeen:
+Bryan Valenzuela:
+Muhammad Siddiqui: Studies some topic related to project one and work on project one going with slow peace, hopefully finished before due date.no blocker.
+Nattee Setobol:
