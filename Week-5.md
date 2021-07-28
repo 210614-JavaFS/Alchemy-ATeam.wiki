@@ -24,6 +24,7 @@ Worked and finished on the manager being able to view history view. Today I need
 
 ***
 Wednesday
+
 Aaron Killeen: 
 
 Bryan Valenzuela:
