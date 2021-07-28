@@ -31,4 +31,4 @@ Bryan Valenzuela:
 
 Muhammad Siddiqui: Studies about the topic of React and working on project one, connecting getting an issue other than that no blockers.
 
-Nattee Setobol:
+Nattee Setobol: Yesterday I tried designed parts of the pages. I fixed the logs so it doesn't create a 300mb file that github doesn't like. Studied angular by reading the lecture notes and try looking up videos on react but didn't find much on react and type script, just react and Javascript.
