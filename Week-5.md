@@ -27,7 +27,7 @@ Wednesday
 
 Aaron Killeen: Got project to show the reimbursements table, no blockers.
 
-Bryan Valenzuela:
+Bryan Valenzuela: Connecting the 2 tables and making the id unique
 
 Muhammad Siddiqui: Studies about the topic of React and working on project one, connecting getting an issue other than that no blockers.
 
