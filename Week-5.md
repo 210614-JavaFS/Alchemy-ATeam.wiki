@@ -22,7 +22,6 @@ Muhammad Siddiqui: Studies some topic related to project one and work on project
 Nattee Setobol:
 Worked and finished on the manager being able to view history view. Today I need to design the pages and make it look nice, add some error messages,  fix the logs so it won't be a big file that github doesn't like, make the login and employee pages more dynamic, etc. I still have a lots of things to do and hopefully I will be finished by Friday. No Blockers.
 
-***
 Wednesday
 
 Aaron Killeen: Got project to show the reimbursements table, no blockers.
@@ -32,3 +31,14 @@ Bryan Valenzuela: Connecting the 2 tables and making the id unique
 Muhammad Siddiqui: Studies about the topic of React and working on project one, connecting getting an issue other than that no blockers.
 
 Nattee Setobol: Yesterday I tried designed parts of the pages. I fixed the logs so it doesn't create a 300mb file that github doesn't like. Studied angular by reading the lecture notes and try looking up videos on react but didn't find much on react and type script, just react and Javascript.
+
+***
+Thursday
+
+Aaron Killeen: Fixed buggy tables that resulted from innerHTML auto completing my code when I used += to add incomplete html tags to it.
+
+Bryan Valenzuela: 
+
+Muhammad Siddiqui:
+
+Nattee Setobol: 
