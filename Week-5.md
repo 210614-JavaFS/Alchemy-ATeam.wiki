@@ -42,3 +42,14 @@ Bryan Valenzuela:
 Muhammad Siddiqui: I was focusing on Project One and completing the part where user can get and send data from/to db. No blockers 
 
 Nattee Setobol: Started on another version of project one. This new project will be an single page app without react. Also As of yesterday, I still don't understand how Reacts works, I will watch more videos on it and practice. Today, I added AES Encryption to every password. The stored password is encoded in base64 format. Although the password is encrypted, my key is still in plain text which worry me, because it's unsecured to leave your key in plain text. No Blockers.
+
+***
+
+Friday
+Aaron Killeen:
+
+Bryan Valenzuela: 
+
+Muhammad Siddiqui: 
+
+Nattee Setobol:
