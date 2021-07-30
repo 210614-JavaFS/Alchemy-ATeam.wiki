@@ -46,7 +46,8 @@ Nattee Setobol: Started on another version of project one. This new project will
 ***
 
 Friday
-Aaron Killeen:
+
+Aaron Killeen: Made some progress on submitting reimbursements, changed SQL code to generate Id's in SQL instead of using ints, also changed SQL code to generate timestamps instead of passing them in as strings, no  blockers.
 
 Bryan Valenzuela: 
 
