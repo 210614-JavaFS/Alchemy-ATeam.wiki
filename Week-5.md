@@ -50,6 +50,6 @@ Aaron Killeen:
 
 Bryan Valenzuela: 
 
-Muhammad Siddiqui: 
+Muhammad Siddiqui: Studies about the redux,still working on it to understand and continue working on project one. no blocker.
 
 Nattee Setobol:
