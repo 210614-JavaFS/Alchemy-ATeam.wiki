@@ -1,5 +1,6 @@
 Week 6
 08/02/2021-08/06/2021
+
 Monday
 
 Nattee Setobol: Working on a small react redux project. I think I got react/redux concept down but in order for me to actually learn, I need to do. No blockers.
@@ -10,6 +11,7 @@ Bryan Valenzuela:
 
 Aaron Killeen:  Presented Project 1, no blockers.
 
+
 Tuesday
 
 Nattee Setobol: 
@@ -18,7 +20,8 @@ Muhammad Siddiqui:
 
 Bryan Valenzuela: 
 
-Aaron Killeen: 
+Aaron Killeen: Worked on project 2 proposal, no blockers.
+
 
 Wednesday
 
@@ -28,7 +31,8 @@ Muhammad Siddiqui:
 
 Bryan Valenzuela: 
 
-Aaron Killeen: 
+Aaron Killeen: Got a project 2 proposal approved, no blockers
+
 
 Thursday
 
@@ -38,7 +42,8 @@ Muhammad Siddiqui:
 
 Bryan Valenzuela: 
 
-Aaron Killeen: 
+Aaron Killeen: Studying react, no blockers
+
 
 Friday
 
@@ -48,4 +53,4 @@ Muhammad Siddiqui:
 
 Bryan Valenzuela: 
 
-Aaron Killeen: 
+Aaron Killeen: Worked on portfolio, more react, no blockers.
