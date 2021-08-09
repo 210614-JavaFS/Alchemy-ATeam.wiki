@@ -7,6 +7,7 @@
 7. [Week 4](https://github.com/210614-JavaFS/Alchemy-ATeam/wiki/Week-4)
 6. [Week 5](https://github.com/210614-JavaFS/Alchemy-ATeam/wiki/Week-5)
 7. [Week 6](https://github.com/210614-JavaFS/Alchemy-ATeam/wiki/Week-6)
+8. [Week 7](https://github.com/210614-JavaFS/Alchemy-ATeam/wiki/Week-7)
 
 
 ---
