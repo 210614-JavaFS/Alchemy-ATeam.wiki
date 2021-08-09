@@ -4,7 +4,7 @@ Aaron Killeen:
 
 Bryan Valenzuela:
 
-Muhammad Siddiqui: Studies New topics over the weekend and work on Project Two and no Blocker. 
+Muhammad Siddiqui: Studies new topics over the weekend and work on Project Two and no Blocker. 
 
 Nattee Setobol:
 
