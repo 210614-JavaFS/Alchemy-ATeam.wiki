@@ -27,7 +27,7 @@ Wednesday
 
 Nattee Setobol: 
 
-Muhammad Siddiqui: 
+Muhammad Siddiqui:Studies and practices react and no Blocker. 
 
 Bryan Valenzuela: 
 
@@ -38,7 +38,7 @@ Thursday
 
 Nattee Setobol: 
 
-Muhammad Siddiqui: 
+Muhammad Siddiqui:Working Login and register front page in react. No Blocker.
 
 Bryan Valenzuela: 
 
@@ -49,7 +49,7 @@ Friday
 
 Nattee Setobol: 
 
-Muhammad Siddiqui: 
+Muhammad Siddiqui: Working on login and register method and. no blockers.
 
 Bryan Valenzuela: 
 
