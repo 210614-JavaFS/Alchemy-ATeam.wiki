@@ -8,4 +8,4 @@ Muhammad Siddiqui: Studies new topics over the weekend and work on Project Two a
 
 Nattee Setobol: mostly Studied over the weekend, tried to create a database using Spring ORM, but couldn't get it to work. maybe I did no enabled component scanning? I will investigate more. 
 
-Javier Gonzalez Martinez:
+Javier Gonzalez Martinez: Studied over the weekend and worked React frontend for projects one.
