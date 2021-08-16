@@ -1,10 +1,10 @@
 Retrospective Project 2
-Nattee -
+* Nattee -
 
-Aaron -
+* Aaron -
 
-Muhammad -
+* Muhammad -
 
-Javier - 
+* Javier - 
 
-Bryan -
+* Bryan -
