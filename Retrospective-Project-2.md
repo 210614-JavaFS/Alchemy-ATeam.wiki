@@ -5,7 +5,7 @@ Retrospective Project 2
 
 * Muhammad - Project two is challenging and requires good practice of front-end and back-end. While working on front-end and back-end we facing some difficults that led us back and let us start over but overall it's good practice to learn different ways. 
 
-* Javier ::
+* Javier :
 
 **What we did right**: We were able to distribute work and fulfill most of the requirements. We managed to finish the product even though we struggled in other areas. 
 
