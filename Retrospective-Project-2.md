@@ -8,7 +8,7 @@ Retrospective Project 2
 * Javier :
 
     **What we did right**: We were able to distribute work and fulfill most of the requirements. We managed to finish the product even though we 
-    struggled in other areas. 
+    struggled in other areas. Once the project started evryone worked on something and played to their strengths.
 
     **What Could be Improved**: Organization from the beginning presented a challenge since at some point information being requested from the frontend 
     did not matched data coming from the backend. Establishing endpoints since the beginning in order to have a RESTfull API. 
