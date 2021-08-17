@@ -5,6 +5,10 @@ Retrospective Project 2
 
 * Muhammad - Project two is challenging and requires good practice of front-end and back-end. While working on front-end and back-end we facing some difficults that led us back and let us start over but overall it's good practice to learn different ways. 
 
-* Javier - 
+* Javier ::
+
+**What we did right**: We were able to distribute work and fulfill most of the requirements. We managed to finish the product even though we struggled in other areas. 
+
+**What Could be Improved**: Organization from the beginning presented a challenge since at some point information being requested from the frontend did not matched data coming from the backend. Establishing endpoints since the beginning in order to have a RESTfull API. 
 
 * Bryan - The problems I had the most with this project was my lack of communication with my teammates. This led to conflict over my work contribution. The other big problem I had was that I mostly worked with what I felt comfortable being the back end and tried not to avoid working on the front end limiting my ability to improve on typescript / react.
